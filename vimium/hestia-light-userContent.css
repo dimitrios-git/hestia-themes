@@ -1,0 +1,262 @@
+/* GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+   hestia — Vimium theme as a Firefox userContent.css, light.
+
+   DERIVED from hestia-light.css (same palette, same selectors);
+   read that file for why each colour is what it is.
+
+   Install it as chrome/userContent.css in a Firefox profile and set the
+   preference toolkit.legacyUserProfileCustomizations.stylesheets to true.
+   That REPLACES the one-time paste into Vimium's "CSS for Vimium UI" setting, and
+   it fixes a bug the paste cannot: the link hints on a window's FIRST page load
+   are injected by Vimium's MV3 background on webNavigation.onCommitted, and that
+   event is lost because the navigation beats the background's startup. A profile
+   stylesheet has no such race.
+
+   Every declaration is !important because user-origin normal declarations lose to
+   author-origin ones, and Vimium injects its own copy at author origin on later
+   navigations. The cost: the in-app setting can no longer override this.
+
+   Two buckets, and the split is what keeps this safe to load on every website:
+   the rules below target Vimium's own page-level elements by their namespaced
+   classes, while everything that styles Vimium's own PAGES — including bare `a`,
+   `h2`, `#container` and `#search-area` — is scoped to moz-extension:// URLs. */
+
+div.internal-vimium-hint-marker,
+div > .vimiumHintMarker {
+  background: #7c3aed !important;
+  border: solid 1px #5b21b6 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 45%) !important;
+}
+
+div.internal-vimium-hint-marker span,
+div > .vimiumHintMarker span {
+  color: #ffffff !important;
+  font-family: inherit !important;
+  font-weight: bold !important;
+  text-shadow: none !important;
+}
+
+div.internal-vimium-hint-marker > .matchingCharacter,
+div > .vimiumHintMarker > .matchingCharacter {
+  color: rgb(255 255 255 / 50%) !important;
+}
+
+div > .vimiumActiveHintMarker {
+  background: #f5f5f5 !important;
+  border-color: #7c3aed !important;
+}
+
+div > .vimiumActiveHintMarker span {
+  color: #7c3aed !important;
+}
+
+div.internal-vimium-input-hint {
+  background-color: rgb(124 58 237 / 20%) !important;
+  border: solid 1px #7c3aed !important;
+}
+
+div.internal-vimium-selected-input-hint {
+  background-color: rgb(124 58 237 / 45%) !important;
+  border: solid 1px #5b21b6 !important;
+}
+
+div.internal-vimium-selected-input-hint span {
+  color: #ffffff !important;
+}
+
+div.vimium-highlighted-frame {
+  border: 5px solid #087a84 !important;
+}
+
+div.vimium-flash {
+  box-shadow: 0 0 4px 2px #7c3aed !important;
+}
+
+body.vimium-find-mode ::selection {
+  background: #7c3aed !important;
+  color: #ffffff !important;
+}
+
+iframe.vimium-help-dialog-frame {
+  background-color: rgb(0 0 0 / 55%) !important;
+}
+
+/* --- Vimium's own pages --------------------------------------------------- */
+/* The vomnibar, HUD, help dialog and options page are moz-extension:// documents
+   (the first two inside an iframe on the page). @-moz-document is dead for web
+   content but still honoured in a user stylesheet, which is exactly this file.
+   The extension UUID is per-profile and random, so match the path, not the host. */
+@-moz-document regexp("moz-extension://[^/]+/pages/(hud_page|vomnibar_page|help_dialog_page|options|command_listing)\\.html.*") {
+  :root {
+    --vimium-background-color: #f5f5f5 !important;
+    --vimium-background-text-color: #1a1a1a !important;
+    --vimium-foreground-color: #e4e4e4 !important;
+    --vimium-foreground-text-color: #1a1a1a !important;
+    --vimium-link-color: #7c3aed !important;
+  }
+
+  #hud-container {
+    background-color: #f5f5f5 !important;
+    color: #1a1a1a !important;
+    border: 1px solid #7c3aed !important;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 55%) !important;
+    font-family: inherit !important;
+  }
+
+  #hud-body {
+    background-color: #f5f5f5 !important;
+  }
+
+  #search-area {
+    color: #1a1a1a !important;
+  }
+
+  #hud.hud-find {
+    background-color: #e4e4e4 !important;
+    border: 1px solid #c6c6c6 !important;
+    color: #1a1a1a !important;
+  }
+
+  span#hud-match-count {
+    color: #626262 !important;
+  }
+
+  #vomnibar {
+    background: #f5f5f5 !important;
+    color: #1a1a1a !important;
+    border: 1px solid #087a84 !important;
+    border-radius: 4px !important;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 55%) !important;
+    font-family: inherit !important;
+  }
+
+  #vomnibar input {
+    background-color: #e4e4e4 !important;
+    color: #1a1a1a !important;
+    border: 1px solid #c6c6c6 !important;
+    box-shadow: none !important;
+  }
+
+  #vomnibar input::selection {
+    background-color: #7c3aed !important;
+    color: #ffffff !important;
+  }
+
+  #vomnibar-search-area {
+    border-bottom: 1px solid #c6c6c6 !important;
+  }
+
+  #vomnibar li {
+    border-bottom: 1px solid #c6c6c6 !important;
+    color: #1a1a1a !important;
+  }
+
+  #vomnibar li .url {
+    color: #7c3aed !important;
+  }
+
+  #vomnibar li .source,
+  #vomnibar li .relevancy {
+    color: #626262 !important;
+  }
+
+  #vomnibar li em,
+  #vomnibar li .title {
+    color: #1a1a1a !important;
+  }
+
+  #vomnibar li .match,
+  #vomnibar li em .match,
+  #vomnibar li .title .match {
+    color: #7c3aed !important;
+    font-weight: bold !important;
+  }
+
+  #vomnibar li.selected {
+    background-color: #7c3aed !important;
+  }
+
+  #vomnibar li.selected,
+  #vomnibar li.selected em,
+  #vomnibar li.selected .title,
+  #vomnibar li.selected .url,
+  #vomnibar li.selected .source,
+  #vomnibar li.selected .relevancy {
+    color: #ffffff !important;
+  }
+
+  #vomnibar li.selected .match,
+  #vomnibar li.selected em .match,
+  #vomnibar li.selected .title .match {
+    color: #ffffff !important;
+    text-decoration: underline !important;
+  }
+
+  #container {
+    background-color: #f5f5f5 !important;
+    border: 2px solid #c6c6c6 !important;
+    border-radius: 6px !important;
+  }
+
+  #dialog {
+    background-color: #f5f5f5 !important;
+    color: #1a1a1a !important;
+  }
+
+  h1,
+  h2 {
+    color: #1a1a1a !important;
+  }
+
+  h1 .vim {
+    color: #7c3aed !important;
+  }
+
+  a {
+    color: #7c3aed !important;
+  }
+
+  a#close {
+    color: #626262 !important;
+  }
+
+  a#close:hover {
+    color: #d70000 !important;
+  }
+
+  div.divider {
+    background-color: #c6c6c6 !important;
+  }
+
+  .help-description {
+    color: #4e4e4e !important;
+  }
+
+  body.vimium-body {
+    background-color: #f5f5f5 !important;
+    color: #1a1a1a !important;
+  }
+
+  body.vimium-body a,
+  body.vimium-body a:visited {
+    color: #7c3aed !important;
+  }
+
+  body.vimium-body textarea,
+  body.vimium-body input {
+    background-color: #e4e4e4 !important;
+    border: 1px solid #c6c6c6 !important;
+    color: #1a1a1a !important;
+  }
+
+  body.vimium-body textarea:focus,
+  body.vimium-body input:focus {
+    border-color: #7c3aed !important;
+    outline: none !important;
+  }
+
+  body.vimium-body div.example {
+    color: #626262 !important;
+  }
+}

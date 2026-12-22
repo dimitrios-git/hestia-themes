@@ -1,0 +1,27 @@
+/* GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+   Thunderbird, the accent of the main window (userChrome.css). Put the file
+   into the chrome folder of a profile and set the preference
+   toolkit.legacyUserProfileCustomizations.stylesheets to true. One file serves
+   dark and light: where the two differ, the value is a light-dark() pair.
+   The selector is * and not :root because the tabs of the unified toolbar are
+   custom elements whose shadow roots declare the variables again. */
+
+* {
+  --selected-item-color: #7c3aed !important;
+  --selected-item-text-color: #ffffff !important;
+  --sidebar-highlight-background-color: #7c3aed !important;
+  --sidebar-highlight-text-color: #ffffff !important;
+  --primary: #7c3aed !important;
+  --tabline-color: #7c3aed !important;
+  --lwt-tab-line-color: #7c3aed !important;
+  --color-primary-default: light-dark(#7c3aed, #9e77f7) !important;
+  --color-primary-hover: light-dark(#5b21b6, #7c3aed) !important;
+  --color-primary-pressed: #5b21b6 !important;
+  --color-primary-soft: light-dark(#e9ddff, #150a24) !important;
+  --color-text-highlight: light-dark(#7c3aed, #9e77f7) !important;
+  --button-link-text-color: light-dark(#7c3aed, #9e77f7) !important;
+  /* toolkit design-system tokens (chrome dialogs) */
+  --color-accent-primary: #7c3aed !important;
+  --color-accent-primary-hover: light-dark(#5b21b6, #9e77f7) !important;
+  --color-accent-primary-active: #5b21b6 !important;
+}

@@ -1,0 +1,76 @@
+/* GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+   wofi stylesheet, hestia light: a whole file, with the colours written in.
+   Install it as ~/.config/wofi/style.css, or hand it to wofi with --style.
+   It uses none of wofi's --wofi-color macros, and it names no font.
+   The frame of the window is the colour of a focused window, not the accent:
+   the launcher is the focused window while it is open. */
+
+* {
+    font-size: 14px;
+}
+
+window {
+    background-color: #f5f5f5;
+    color: #1a1a1a;
+    border: 2px solid #087a84;
+}
+
+#outer-box {
+    margin: 0;
+    padding: 12px;
+}
+
+#input {
+    margin-bottom: 12px;
+    padding: 8px 12px;
+    background-color: #e4e4e4;
+    color: #1a1a1a;
+    border: 1px solid #c6c6c6;
+    border-radius: 0;
+    outline: none;
+    box-shadow: none;
+}
+
+#input:focus {
+    border: 1px solid #7c3aed;
+    outline: none;
+    box-shadow: none;
+}
+
+#input image {
+    color: #4e4e4e;
+}
+
+#scroll {
+    margin: 0;
+}
+
+#inner-box {
+    margin: 0;
+}
+
+#entry {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 0;
+}
+
+#entry image {
+    margin-right: 10px;
+}
+
+#text {
+    color: #4e4e4e;
+}
+
+#entry:selected {
+    background-color: #7c3aed;
+}
+
+#entry:selected #text {
+    color: #ffffff;
+}
+
+#text:selected {
+    color: #ffffff;
+}

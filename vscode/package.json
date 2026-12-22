@@ -1,0 +1,32 @@
+{
+  "name": "hestia-theme",
+  "displayName": "hestia",
+  "description": "The hestia colour theme, dark and light, rendered from the hestia palette.",
+  "version": "0.13.1",
+  "publisher": "dimitrios-git",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dimitrios-git/hestia-themes"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "hestia dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/hestia-dark-color-theme.json"
+      },
+      {
+        "label": "hestia light",
+        "uiTheme": "vs",
+        "path": "./themes/hestia-light-color-theme.json"
+      }
+    ]
+  }
+}

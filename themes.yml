@@ -1,0 +1,691 @@
+# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# What is themed, what is not, and what was decided against.
+
+name: hestia-themes
+palette_version: 0.13.1
+licence: GPL-3.0-or-later
+statuses:
+  maintained: Rendered from the palette at every release, and in use.
+  frozen: Rendered from the palette at every release, but no longer looked at when the application
+    changes.
+  not-themed: In use, and not themed, or only in part.
+  not-pursued: Decided against.
+themes:
+- id: bat
+  name: bat
+  category: terminal tools
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - bat/hestia-dark.tmTheme
+  - bat/hestia-light.tmTheme
+  install: Copy both files into the themes folder of bat's configuration directory (`bat --config-dir`),
+    run `bat cache --build`, then use `--theme=hestia-dark` or `--theme=hestia-light`.
+  install_tried:
+    date: '2026-12-22'
+    with: bat 0.25.0
+  seen_live: unknown
+  limits:
+  - Both files carry the name hestia inside. bat goes by the file name; a tool that goes by the inner
+    name sees one theme.
+- id: shiki
+  name: Shiki
+  category: web
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - shiki/hestia-dark.json
+  - shiki/hestia-light.json
+  install: Load a file as JSON and hand the object to Shiki as a theme; the themes are named hestia-dark
+    and hestia-light.
+  install_tried: not tried
+  seen_live: unknown
+  limits:
+  - The light theme's background is pure white, the surface of a code block on a light page.
+- id: waybar
+  name: Waybar
+  category: desktop
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - waybar/hestia-dark.css
+  - waybar/hestia-light.css
+  install: Copy one file beside your `style.css` and `@import` it at the top.
+  install_tried: not tried
+  seen_live: unknown
+  limits:
+  - It defines colour names only (`@define-color bg`, `text`, `accent` and so on). Your stylesheet
+    has to use them.
+- id: glow
+  name: glow
+  category: terminal tools
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - glow/hestia-dark.json
+  - glow/hestia-light.json
+  install: '`glow --style /path/to/hestia-dark.json FILE`, or name the file under `style:` in glow''s
+    own configuration file.'
+  install_tried:
+    date: '2026-12-22'
+    with: glow, a build that reports no version
+  seen_live: unknown
+- id: gedit
+  name: gedit
+  category: editors
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - gedit/hestia-dark.xml
+  - gedit/hestia-light.xml
+  install: Copy both files into a `libgedit-gtksourceview-300/styles` folder that gedit reads (under
+    `/usr/local/share` for every account), then choose the scheme in gedit's preferences.
+  install_tried: not tried
+  seen_live: unknown
+  limits:
+  - Both schemes are listed under the name hestia; their ids are hestia-dark and hestia-light.
+- id: tmux
+  name: tmux
+  category: terminal tools
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - tmux/hestia-dark.conf
+  - tmux/hestia-light.conf
+  install: Add `source-file /path/to/hestia-dark.conf` to your `~/.tmux.conf`.
+  install_tried:
+    date: '2026-12-22'
+    with: tmux 3.5a
+  seen_live: unknown
+- id: konsole
+  name: Konsole
+  category: terminals
+  status: frozen
+  variants:
+  - dark
+  - light
+  files:
+  - konsole/Hestia-dark.colorscheme
+  - konsole/Hestia-light.colorscheme
+  - konsole/Hestia-dark.profile
+  - konsole/Hestia-light.profile
+  install: Copy the four files into `~/.local/share/konsole/`. Then start Konsole with one of the
+    two profiles, `konsole --profile Hestia-dark` or `konsole --profile Hestia-light`, or choose the
+    profile of that name in Konsole. To keep a profile of your own instead, choose the colour scheme
+    of that name on its Appearance page.
+  install_tried:
+    date: '2026-12-22'
+    with: Konsole 25.04.2
+    how: 'The four files were copied into an empty `~/.local/share/konsole/`. `konsole --list-profiles`
+      named both profiles, and a Konsole started with each, without a screen, answered a query for
+      its own colours with the scheme''s foreground and background. The cursor''s colour cannot be
+      asked for that way. No window was opened: Konsole''s list of profiles and the Appearance page
+      were not seen.'
+  seen_live: unknown
+  limits:
+  - A profile carries the colour scheme and the cursor's two colours and nothing else. It sets no
+    font, margin, scrollbar or bell.
+  - Konsole takes the cursor's colours from a profile. With the colour scheme alone, on a profile
+    of your own, the cursor is not the violet one.
+  - '`konsole --profile` takes the name of the file. A name it does not find is no error: Konsole
+    starts with its default profile and says nothing.'
+- id: gdu
+  name: gdu
+  category: terminal tools
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - gdu/hestia-dark.yaml
+  - gdu/hestia-light.yaml
+  install: Copy one file to `~/.gdu.yaml`, or pass it with `--config-file`.
+  install_tried: not tried
+  version_note: gdu 5.25 colours only the selected row, so the theme needs a newer gdu; 5.37 is the
+    one it was made on.
+  seen_live: unknown
+  limits:
+  - The file also switches off gdu's question before quitting, which is a behaviour and not a colour.
+- id: windows-terminal
+  name: Windows Terminal
+  category: terminals
+  status: maintained
+  variants:
+  - both
+  files:
+  - windows-terminal/hestia-schemes.json
+  install: Copy the file into `%LOCALAPPDATA%\Microsoft\Windows Terminal\Fragments\hestia\` and start
+    Windows Terminal again; hestia-dark and hestia-light are then in its list of colour schemes.
+  install_tried: not tried
+  seen_live: unknown
+  limits:
+  - The file cannot carry a comment, so it has no line that says which palette it was rendered from;
+    themes.yml says it.
+- id: vim
+  name: Vim and Neovim
+  category: editors
+  status: maintained
+  variants:
+  - both
+  files:
+  - colors/hestia.vim
+  install: 'With a plugin manager, name this repository: for vim-plug the line is `Plug ''dimitrios-git/hestia-themes''`.
+    Without one, copy `hestia.vim` into `~/.vim/colors/` (Neovim: `~/.config/nvim/colors/`). Then
+    `:set background=dark` or `light`, and `:colorscheme hestia`.'
+  install_tried:
+    date: '2026-12-22'
+    with: Vim 9.1 (patch 1244) and Neovim 0.10.4
+    how: 'Of the two ways the note gives, the second was followed: the file was copied, and each editor,
+      started without a user configuration, loaded the colourscheme with `background` dark and light
+      and printed no message. The line for a plugin manager was not run: the tree of this repository
+      was put on each editor''s runtime path by hand instead, which is where a manager puts it, with
+      the same result. No window was opened.'
+  version_note: Stated for Vim 8.2 or newer and for a maintained Neovim. It was tried with the versions
+    the install note was followed with, and with no other.
+  seen_live: unknown
+  limits:
+  - With `termguicolors` set the colours are the palette's exact values; without it they are cells
+    of the terminal's 256 colours, picked by hand.
+  - 'Vim in a terminal with fewer than 256 colours gets no colours from the file: only bold, underline
+    and reverse, from the block named under Attribution.'
+  - Vim and Neovim find the parts of a file differently (Neovim's treesitter parses where Vim matches
+    patterns), so where one colour ends and the next begins can differ between the two, for example
+    in Markdown and at TODO markers.
+  attribution:
+  - 'The palette''s ancestor is wildcharm, by Maxim Kim (https://github.com/vim/colorschemes): the
+    hestia palette was derived from it.'
+  - The fallback for terminals with fewer than 256 colours, the last block of `hestia.vim`, is wildcharm's
+    own, less six lines.
+  - wildcharm is distributed under the Vim license.
+  licence_texts:
+  - file: LICENSES/vim.txt
+    name: the Vim license
+- id: kitty
+  name: kitty
+  category: terminals
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - kitty/hestia-dark.conf
+  - kitty/hestia-light.conf
+  install: Copy one file beside your `kitty.conf` and add the line `include hestia-dark.conf` to it.
+  install_tried:
+    date: '2026-12-22'
+    with: kitty 0.41.1
+    how: kitty's own reader of the configuration took the file through the include and refused no
+      line; no window was opened.
+  seen_live: unknown
+  limits:
+  - In the dark file the background is also ANSI colour 0, so text printed in colour 0 does not show
+    on it.
+- id: alacritty
+  name: Alacritty
+  category: terminals
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - alacritty/hestia-dark.toml
+  - alacritty/hestia-light.toml
+  install: 'Keep one file where you like and import it from `alacritty.toml`: `import = ["/path/to/hestia-dark.toml"]`
+    under `[general]`.'
+  install_tried:
+    date: '2026-12-22'
+    with: alacritty 0.15.1
+    how: '`alacritty migrate --dry-run` followed the import and read the file, with nothing to change
+      in it; no window was opened.'
+  seen_live: unknown
+- id: zellij
+  name: zellij
+  category: terminal tools
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - zellij/hestia-dark.kdl
+  - zellij/hestia-light.kdl
+  install: Copy one of the two files to `~/.config/zellij/themes/hestia.kdl` and set `theme "hestia"`
+    in `config.kdl`.
+  install_tried:
+    date: '2026-12-22'
+    with: zellij 0.45.1
+    how: '`zellij setup --check` read the file in the themes folder and found the configuration well
+      defined; no session was started.'
+  version_note: Written for the theme format of zellij 0.44.
+  seen_live: unknown
+  limits:
+  - Both files define the theme under the one name hestia, so only one of them can be installed at
+    a time.
+- id: mako
+  name: mako
+  category: desktop
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - mako/hestia-dark.conf
+  - mako/hestia-light.conf
+  install: Add `include=/path/to/hestia-dark.conf` as the LAST line of your mako configuration and
+    run `makoctl reload`.
+  install_tried: not tried
+  seen_live: unknown
+  limits:
+  - The file ends in a section for urgent notifications, so a key written after the include would
+    land in that section.
+  - That section also sets `default-timeout=0`, which is a behaviour and not a colour. An urgent notification
+    stays until it is dismissed.
+- id: swaylock
+  name: swaylock
+  category: desktop
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - swaylock/hestia-dark.conf
+  - swaylock/hestia-light.conf
+  install: Copy one file to `~/.config/swaylock/config`, or start swaylock with `--config /path/to/hestia-dark.conf`.
+  install_tried:
+    date: '2026-12-22'
+    with: swaylock 1.8.2
+    how: In a sway session without a screen, swaylock was started with `--config` and each of the
+      two files, and once with the light file copied to the place the note names. A picture of each
+      lock screen had the file's ground, ring and inside colours. It was ended by its unlock signal,
+      so no password was typed and the colours of typing, checking and a wrong password were not seen.
+  seen_live: unknown
+  limits:
+  - It is a whole configuration file, because swaylock cannot include one file in another.
+  - Beside the colours it names a font (Lilex Nerd Font Mono), sets the size of the indicator and
+    switches on the Caps Lock indicator and the count of failed attempts.
+- id: swaynag
+  name: swaynag
+  category: desktop
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - swaynag/hestia-dark.conf
+  - swaynag/hestia-light.conf
+  install: Copy one file to `~/.config/swaynag/config`, or start swaynag with `--config /path/to/hestia-dark.conf`.
+  install_tried:
+    date: '2026-12-22'
+    with: swaynag 1.10.1
+    how: In a sway session without a screen, swaynag was started with `--config` and each of the two
+      files, and once with the light file copied to the place the note names. A picture of each bar
+      had the file's colours. No button was pressed and the details pane was not opened.
+  seen_live: unknown
+  limits:
+  - It is a whole configuration file.
+  - Without `-t`, swaynag shows a message of its `error` type. Both files give `error` and `warning`
+    the same red banner, so the dark and the light file look alike there, but for the details pane.
+    A variant's ground colours show with a type of your own.
+  - Beside the colours it names a font (Lilex Nerd Font Mono 11) and sets the padding and the gaps
+    of the buttons.
+- id: zathura
+  name: zathura
+  category: viewers
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - zathura/hestia-dark.conf
+  - zathura/hestia-light.conf
+  install: Copy one file beside your `zathurarc` and add the line `include hestia-dark.conf` to it.
+  install_tried:
+    date: '2026-12-22'
+    with: zathura 0.5.11
+    how: In a sway session without a screen, zathura opened a blank page with a `zathurarc` of that
+      one line and the file beside it, once for each of the two files. A picture had the file's ground
+      and status bar; the page was recoloured with the dark file and white with the light one. The
+      input bar, the completion and the index were not opened.
+  seen_live: unknown
+  limits:
+  - The dark file switches the recolouring of pages on (`set recolor true`), so a document is shown
+    in the theme's colours until you toggle it. The light file switches it off.
+- id: vifm
+  name: vifm
+  category: file managers
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - vifm/hestia-dark.vifm
+  - vifm/hestia-light.vifm
+  install: Copy both files into `~/.config/vifm/colors/` and add `colorscheme hestia-dark` to your
+    `vifmrc`.
+  install_tried:
+    date: '2026-12-22'
+    with: vifm 0.14
+  seen_live: unknown
+  limits:
+  - The file paints no background of its own. It shows the terminal's, so it expects a terminal with
+    the hestia colours.
+- id: dircolors
+  name: ls (dircolors)
+  category: terminal tools
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - dircolors/hestia-dark.dircolors
+  - dircolors/hestia-light.dircolors
+  install: Save one file, for instance as `~/.dircolors`, and add `eval "$(dircolors -b ~/.dircolors)"`
+    to your shell's start-up file.
+  install_tried:
+    date: '2026-12-22'
+    with: GNU coreutils 9.7
+  seen_live: unknown
+  limits:
+  - The colours are fixed indices of the 256-colour set, so the file needs a terminal with 256 colours.
+    It does not need a terminal theme.
+- id: ranger
+  name: ranger
+  category: file managers
+  status: frozen
+  variants:
+  - dark
+  - light
+  files:
+  - ranger/hestia-dark.py
+  - ranger/hestia-light.py
+  install: Copy both files into `~/.config/ranger/colorschemes/` and add `set colorscheme hestia-dark`
+    to your `rc.conf`.
+  install_tried:
+    date: '2026-12-22'
+    with: ranger 1.9.4
+  seen_live: unknown
+- id: thunderbird
+  name: Thunderbird
+  category: mail
+  status: maintained
+  variants:
+  - both
+  files:
+  - thunderbird/userChrome.css
+  - thunderbird/userContent.css
+  install: Copy both files into the `chrome` folder of your Thunderbird profile (create the folder
+    if it is not there), set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true` in the
+    Config Editor, and start Thunderbird again.
+  install_tried: not tried
+  version_note: Written against Thunderbird 140. The names it sets are Thunderbird's own and can change
+    with a release.
+  seen_live:
+  - date: '2026-10-31'
+    with: Thunderbird 140.14 ESR
+    variant: not recorded
+  limits:
+  - The files set the accent only. Dark and light themselves are Thunderbird's own themes.
+  - Scrollbars and selected text in a message take their colour from the system, not from these files.
+- id: vimium
+  name: Vimium
+  category: web
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - vimium/hestia-dark.css
+  - vimium/hestia-light.css
+  - vimium/hestia-dark-userContent.css
+  - vimium/hestia-light-userContent.css
+  install: 'Paste the whole of `hestia-dark.css` into "CSS for Vimium UI" under Advanced Options on
+    Vimium''s options page. In Firefox the `-userContent.css` file does the same from the profile
+    instead: copy it to `chrome/userContent.css` in the profile and set `toolkit.legacyUserProfileCustomizations.stylesheets`
+    to `true`.'
+  install_tried: not tried
+  version_note: Written against Vimium 2.4.2. Every selector repeats one of Vimium's own, so a later
+    Vimium may need other ones.
+  seen_live: unknown
+  limits:
+  - Vimium keeps the pasted text in its settings and does not read a file, so the paste is repeated
+    in every browser profile.
+  - The `-userContent.css` file outranks the setting. With it in place, a change made in "CSS for
+    Vimium UI" has no effect.
+  - A file is one variant. It does not follow the browser's dark or light preference.
+- id: sway
+  name: sway
+  category: desktop
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - sway/hestia-dark.conf
+  - sway/hestia-light.conf
+  install: Add `include /path/to/hestia-dark.conf` near the top of your sway configuration and use
+    the variables it defines in your own lines, such as `client.focused`.
+  install_tried:
+    date: '2026-12-22'
+    with: sway 1.10.1
+    how: '`sway -C` validated a configuration that includes the file and uses its variables in four
+      `client` lines; no session was started.'
+  seen_live: unknown
+  limits:
+  - It defines eight variables (`$bg`, `$surface`, `$border`, `$text`, `$dim`, `$accent`, `$accent_fg`,
+    `$focus`) and styles nothing by itself. A comment in the file shows four `client` lines that use
+    them.
+  - It sets no desktop background, no cursor theme and no GTK setting.
+- id: gnome-terminal
+  name: GNOME Terminal
+  category: terminals
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - gnome-terminal/hestia-dark.dconf
+  - gnome-terminal/hestia-light.dconf
+  install: 'Find the id of the profile to colour (`gsettings get org.gnome.Terminal.ProfilesList default`
+    prints the default one''s), then load a file onto it: `dconf load /org/gnome/terminal/legacy/profiles:/:ID/
+    < hestia-dark.dconf`.'
+  install_tried:
+    date: '2026-12-22'
+    with: dconf 0.40.0 and the settings schema of GNOME Terminal 3.56.2
+    how: The keys were loaded onto the default profile of an empty settings database and read back
+      through GNOME Terminal's schema; the terminal itself was not opened.
+  seen_live: unknown
+  limits:
+  - The file holds the colour keys of one profile and nothing else. It sets no font, adds no profile,
+    and leaves the menu bar and the window's own dark or light variant alone.
+  - Loading it overwrites the colours of the profile it is loaded onto.
+- id: yazi
+  name: yazi
+  category: file managers
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - yazi/hestia-dark.toml
+  - yazi/hestia-light.toml
+  install: Copy one file to `~/.config/yazi/theme.toml`.
+  install_tried:
+    date: '2026-12-22'
+    with: yazi 26.9.1
+    how: yazi was started in a terminal of its own with each of the two files as `theme.toml`. File
+      names had the file's colours, and the icons yazi's own. With the hint of the first limit followed,
+      each icon had the colour of its file name.
+  version_note: Written for yazi 26. The section names `[mgr]`, `[tabs]` and `[indicator]` are those
+    of that release.
+  seen_live: unknown
+  limits:
+  - It has no icon table, so yazi draws its icons in its own colours and not in the colour of the
+    file name. For icons in the colour of the file name, copy the `[icon]` table of yazi's own preset
+    theme (`yazi-config/preset/theme-dark.toml` in yazi's source) to the end of the file and remove
+    every `fg` from it.
+  - It names no syntax theme for the preview of code. The bat theme in this repository can serve,
+    through `syntect_theme` under `[mgr]`.
+  - It replaces the rounded ends of yazi's status bar, tabs and cursor bar with square ones, which
+    is a shape and not a colour.
+- id: wofi
+  name: wofi
+  category: desktop
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - wofi/hestia-dark.css
+  - wofi/hestia-light.css
+  install: Copy one file to `~/.config/wofi/style.css`, or start wofi with `--style /path/to/hestia-dark.css`.
+  install_tried:
+    date: '2026-12-22'
+    with: wofi 1.4.1
+    how: In a sway session without a screen, wofi was started in its dmenu mode with `--style` and
+      each of the two files, and once with the light file copied to the place the note names. A picture
+      of each launcher had the file's ground, frame, input field, border and selection colours. Nothing
+      was typed and no entry was chosen. wofi printed one GTK message at each start, which the limits
+      describe.
+  seen_live: unknown
+  limits:
+  - It is a whole stylesheet. Beside the colours it sets the paddings and the borders, square corners
+    and a text size of 14px. It names no font.
+  - The colours are written into the file. It uses none of wofi's `--wofi-color` macros, so a colours
+    file of yours changes nothing in it.
+  - The frame of the window is the colour that the sway file of this repository calls `$focus`, not
+    the accent.
+  - 'With it, wofi 1.4.1 prints one GTK message when it starts (`gtk_widget_set_size_request: assertion
+    ''height >= -1'' failed`) and opens all the same. The margin and the padding of the input field
+    bring it. It was not printed when wofi was started with `--height 400`.'
+  - A stylesheet that wofi does not find is no error. wofi opens with GTK's own look and prints nothing.
+- id: vscode
+  name: Visual Studio Code
+  category: editors
+  status: maintained
+  variants:
+  - dark
+  - light
+  files:
+  - vscode/package.json
+  - vscode/themes/hestia-dark-color-theme.json
+  - vscode/themes/hestia-light-color-theme.json
+  install: 'The folder is an extension. In it, run `npx @vscode/vsce package -o ../hestia-theme.vsix`
+    (this needs Node.js), then `code --install-extension ../hestia-theme.vsix`, and choose hestia
+    dark or hestia light under Preferences: Color Theme.'
+  install_tried:
+    date: '2026-12-22'
+    with: Visual Studio Code 1.151.1 and vsce 4.1.1
+    how: The package was built from the folder and installed into an empty extensions folder, where
+      Visual Studio Code listed it; no window was opened.
+  min_version: '1.75'
+  seen_live:
+  - date: '2026-10-31'
+    with: Visual Studio Code 1.136
+    variant: dark
+  limits:
+  - It is on no marketplace; the extension is built from this folder.
+  - Visual Studio Code 1.127 did not register the folder when it was only linked into its extensions
+    folder, which is why the note builds a package.
+  - '`package.json` cannot carry a comment; its `version` is the version of the palette it was rendered
+    from.'
+- id: qt5
+  name: Qt 5 applications
+  category: toolkits
+  status: not-themed
+  reason: No working way yet. Debian 13 ships the KDE platform theme for Qt 6 only, so a Qt 5 application
+    falls back to Qt's built-in look. Forcing the Breeze style gives the widgets their shape, not
+    the colours.
+  since: '2026-08-12'
+- id: qt6-plain
+  name: Qt 6 applications that are not KDE's
+  category: toolkits
+  status: not-themed
+  reason: They do not read the KDE colour scheme and would need a Qt platform theme of their own.
+    Put off until such an application is in use.
+- id: gtk4
+  name: GTK 4 and libadwaita applications
+  category: toolkits
+  status: not-themed
+  reason: 'Dark and light follow the system preference, but the accent stays libadwaita''s own: libadwaita
+    1.7, which Debian 13 ships, does not take an accent from a stylesheet. From 1.8 on it does.'
+- id: disk-usage-guis
+  name: Filelight and Disk Usage Analyzer
+  category: viewers
+  status: not-themed
+  reason: Not looked at yet. Filelight should follow the KDE colour scheme, Disk Usage Analyzer libadwaita.
+- id: obs
+  name: OBS Studio
+  category: media
+  status: not-themed
+  reason: Not themed, and no attempt is recorded.
+- id: calibre
+  name: calibre
+  category: viewers
+  status: not-themed
+  reason: A Qt 6 application; it waits for the work on Qt applications.
+- id: kvantum
+  name: Kvantum for Qt
+  category: toolkits
+  status: not-pursued
+  reason: KDE applications take the exact colours from a KDE colour scheme alone, with no style engine,
+    no root and no environment variable.
+- id: gtk-theme-for-gtk4
+  name: a GTK theme for GTK 4 applications
+  category: toolkits
+  status: not-pursued
+  reason: libadwaita ignores external themes, and the GTK 4 part of the GTK 3 theme in use broke libadwaita
+    applications into light on a dark desktop. GTK 4 applications keep Adwaita; the `GTK_THEME` variable
+    is not set.
+- id: yaru-icons
+  name: the Yaru icon theme
+  category: desktop
+  status: not-pursued
+  reason: It has none of the icons of Cinnamon's settings panels, and its folders had to be built
+    from source. Papirus took its place.
+  since: '2026-12-13'
+- id: gnome
+  name: a themed GNOME desktop
+  category: desktop
+  status: not-pursued
+  reason: GNOME's own applications are GTK 4 and libadwaita, which a GTK theme does not style, and
+    a traditional layout would hang on extensions to recheck at every upgrade.
+  since: '2026-12-13'
+- id: cava-light
+  name: a light variant for cava
+  category: terminal tools
+  status: not-pursued
+  reason: 'One gradient serves both: cava''s background is the terminal''s, and its bars are filled
+    shapes, not text.'
+  since: '2026-07-03'
+- id: treesitter-queries
+  name: custom tree-sitter queries for Neovim
+  category: editors
+  status: not-pursued
+  reason: A few constructs are coloured differently in Neovim than in the TextMate family (bat, Shiki,
+    VS Code), because the grammars capture them differently. Evening them out needs custom queries
+    per language; the differences are accepted.
+  since: '2026-07-09'
+- id: system-monitor-graphs
+  name: the graphs of MATE System Monitor
+  category: desktop
+  status: not-pursued
+  reason: 'They are drawn on white in every theme: the colour is fixed in the program (seen in 1.26.3
+    and 1.28.2). Accepted.'
+  since: '2026-12-17'
+- id: dropped-tools
+  name: tools that were tried and not kept
+  category: other
+  status: not-pursued
+  reason: 'No theme is made for a tool that did not stay: Thunar, GNU Screen, mpvpaper, ncdu, VLC
+    and tuigreet.'
