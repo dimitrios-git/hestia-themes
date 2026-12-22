@@ -2,7 +2,7 @@
   "name": "hestia-theme",
   "displayName": "hestia",
   "description": "The hestia colour theme, dark and light, rendered from the hestia palette.",
-  "version": "0.13.1",
+  "version": "0.14.0",
   "publisher": "dimitrios-git",
   "license": "GPL-3.0-or-later",
   "repository": {

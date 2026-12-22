@@ -1,4 +1,4 @@
-" GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+" GENERATED for hestia-themes from palette.yml v0.14.0 + scopes.yml — do not edit; the colours change in the palette
 " vifm colour scheme, hestia dark. Put the file into the colors folder of
 " vifm's configuration directory and name it in vifmrc with `colorscheme`.
 " The canvas paints NO background (guibg=default): the terminal's own ground

@@ -1,4 +1,4 @@
-" GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+" GENERATED for hestia-themes from palette.yml v0.14.0 + scopes.yml — do not edit; the colours change in the palette
 " hestia.vim — hestia's editor colorscheme (Vim + Neovim). Inspired by the
 " wildcharm scheme (Maxim Kim); hestia owns it now — the palette was derived
 " from wildcharm, so the look is unchanged save hestia's documented deviations

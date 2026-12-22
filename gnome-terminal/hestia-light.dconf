@@ -1,4 +1,4 @@
-# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# GENERATED for hestia-themes from palette.yml v0.14.0 + scopes.yml — do not edit; the colours change in the palette
 # GNOME Terminal colours, hestia light: the colour keys of one profile. Load
 # them onto a profile of yours. ID is the profile's id, which
 # `gsettings get org.gnome.Terminal.ProfilesList default` prints for the default one:

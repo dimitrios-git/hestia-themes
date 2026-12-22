@@ -1,4 +1,4 @@
-# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# GENERATED for hestia-themes from palette.yml v0.14.0 + scopes.yml — do not edit; the colours change in the palette
 # ranger colour scheme, hestia light. Put the file into the colorschemes
 # folder of ranger's configuration directory and select it in rc.conf with
 # `set colorscheme` and the file's name without .py.
