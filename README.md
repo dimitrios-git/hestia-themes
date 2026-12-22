@@ -1,18 +1,27 @@
-# hestia.vim
+# hestia-themes
+
+The colour themes of the hestia Linux desktop, dark and light, rendered from
+one palette and published for people who want the themes without the project.
+
+Today this repository holds the colorscheme for Vim and Neovim. The themes for
+the other applications hestia uses are added with the next release, each in a
+folder of its own.
+
+This repository was named `hestia.vim` until 2026-12-22. The old address
+redirects here, so an existing install keeps updating.
+
+## Vim and Neovim
 
 A dark **and** light colorscheme for Vim and Neovim — violet accent, saturated
 brand-anchored syntax hues, and a WCAG-AA contrast discipline behind every
-colour choice.
-
-This is the editor colorscheme of the hestia Linux desktop, packaged standalone
-for people who want the theme without the project. Vim and Neovim draw from one
-colour table — same palette, same highlight groups in both.
+colour choice. Vim and Neovim draw from one colour table — same palette, same
+highlight groups in both.
 
 ![hestia dark — Python](img/hero-dark.png)
 
 ![hestia light — Python](img/hero-light.png)
 
-## Features
+### Features
 
 - **One file, both variants** — `set background=dark` or `light` before (or
   after) `colorscheme hestia`; the scheme follows `&background`.
@@ -37,7 +46,7 @@ colour table — same palette, same highlight groups in both.
 
 ![hestia dark — vimdiff](img/diff-dark.png)
 
-## Install
+### Install
 
 Requires Vim 8.2+ or any maintained Neovim. `termguicolors` is recommended
 (exact colours); 256-colour terminals work via the built-in fallback.
@@ -46,7 +55,7 @@ Requires Vim 8.2+ or any maintained Neovim. `termguicolors` is recommended
 
 ```lua
 {
-  "dimitrios-git/hestia.vim",
+  "dimitrios-git/hestia-themes",
   lazy = false,
   priority = 1000,
   config = function()
@@ -60,7 +69,7 @@ Requires Vim 8.2+ or any maintained Neovim. `termguicolors` is recommended
 **vim-plug**
 
 ```vim
-Plug 'dimitrios-git/hestia.vim'
+Plug 'dimitrios-git/hestia-themes'
 ```
 
 ```vim
@@ -72,14 +81,14 @@ colorscheme hestia
 **Vim native packages**
 
 ```sh
-git clone https://github.com/dimitrios-git/hestia.vim \
-    ~/.vim/pack/themes/start/hestia.vim
+git clone https://github.com/dimitrios-git/hestia-themes \
+    ~/.vim/pack/themes/start/hestia-themes
 ```
 
 **Manual** — copy `colors/hestia.vim` into `~/.vim/colors/` (Vim) or
 `~/.config/nvim/colors/` (Neovim).
 
-## Palette
+### Palette
 
 The ground is `#1a1a1a` (dark) / `#f5f5f5` (light), text `#e0e0e0` / `#1a1a1a`,
 and the accent — cursor, statusline, selections — is the hestia violet
@@ -102,7 +111,7 @@ The green/magenta/coral/teal/purple family comes from
 blue and type yellow are deliberate functional anchors (a warm/cool split code
 needs to scan). Each hue is lightness-tuned per variant until it clears AA.
 
-## More languages
+### More languages
 
 <details>
 <summary><b>TypeScript</b></summary>
