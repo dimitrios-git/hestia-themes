@@ -26,8 +26,7 @@ colour table — same palette, same highlight groups in both.
 - **Truecolor with an exact 256-colour fallback** — with `termguicolors` you
   get the exact palette; without it, hand-picked xterm-256 cells.
 - **Accessibility as a design rule** — every plain-text syntax foreground
-  clears WCAG AA (4.5:1) against the ground *and* the raised surfaces
-  (cursorline, popup menus) of its variant.
+  clears WCAG AA (4.5:1) against the ground of its variant.
 - **A tasteful italic layer** — builtins, parameters, `self`/`this`/`cls` and
   booleans render in their group's colour but italic: extra structure without
   extra hues.
@@ -185,10 +184,15 @@ public home, but not where it is authored.
   by Maxim Kim — hestia's palette was originally derived from it, and this
   scheme preserves that lineage (with hestia's documented deviations: the
   violet accent, the Memphis-brand syntax re-anchor, AA-driven lifts).
+- The fallback for terminals with fewer than 256 colours (the last block of
+  `colors/hestia.vim`) is wildcharm's own, less six lines. wildcharm is
+  distributed under the Vim license; its text is in
+  [`LICENSES/vim.txt`](LICENSES/vim.txt).
 - Syntax hues from **thecodingidiot**'s Memphis brand accents.
 - Generated from the **hestia** desktop's palette, where the design decisions
   (and their reasoning) are logged.
 
 ## License
 
-[GPL-3.0](LICENSE), same as hestia.
+[GPL-3.0-or-later](LICENSE), same as hestia. The text of the Vim license, under
+which wildcharm is distributed, is in [`LICENSES/vim.txt`](LICENSES/vim.txt).
