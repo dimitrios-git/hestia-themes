@@ -26,7 +26,8 @@ colour table — same palette, same highlight groups in both.
 - **Truecolor with an exact 256-colour fallback** — with `termguicolors` you
   get the exact palette; without it, hand-picked xterm-256 cells.
 - **Accessibility as a design rule** — every plain-text syntax foreground
-  clears WCAG AA (4.5:1) against the ground of its variant.
+  clears WCAG AA (4.5:1) against the ground and the cursor line of its
+  variant.
 - **A tasteful italic layer** — builtins, parameters, `self`/`this`/`cls` and
   booleans render in their group's colour but italic: extra structure without
   extra hues.
@@ -88,12 +89,12 @@ and the accent — cursor, statusline, selections — is the hestia violet
 |---|---|---|
 | Keywords, operators | `#4a8fe4` | `#1c65bd` |
 | Strings | `#32a148` | `#247534` |
-| Functions | `#f840ac` | `#c60777` |
+| Functions | `#f840ac` | `#c50476` |
 | Types | `#e0a020` | `#855f12` |
-| Constants, numbers | `#ff4f38` | `#cc1800` |
+| Constants, numbers | `#ff4f38` | `#cb1600` |
 | Preprocessor, imports, decorators | `#0cb2c0` | `#08717a` |
 | Escapes, regex, special | `#9e77f7` | `#733af4` |
-| Comments | `#8c8c8c` | `#6c6c6c` |
+| Comments | `#8c8c8c` | `#626262` |
 | Errors | `#d70000` | `#d70000` |
 
 The green/magenta/coral/teal/purple family comes from
