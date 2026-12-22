@@ -1,0 +1,19 @@
+# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# GNOME Terminal colours, hestia light: the colour keys of one profile. Load
+# them onto a profile of yours. ID is the profile's id, which
+# `gsettings get org.gnome.Terminal.ProfilesList default` prints for the default one:
+#   dconf load /org/gnome/terminal/legacy/profiles:/:ID/ < this-file
+# dconf load merges: keys not listed here are left alone.
+[/]
+use-theme-colors=false
+foreground-color='#1a1a1a'
+background-color='#f5f5f5'
+bold-color-same-as-fg=true
+bold-is-bright=false
+palette=['#000000', '#d70000', '#237133', '#af5f00', '#005faf', '#be0772', '#076d76', '#8a8a8a', '#808080', '#d11800', '#277e39', '#d78700', '#0087d7', '#d40880', '#087a84', '#ffffff']
+cursor-colors-set=true
+cursor-background-color='#7c3aed'
+cursor-foreground-color='#ffffff'
+highlight-colors-set=true
+highlight-background-color='#7c3aed'
+highlight-foreground-color='#ffffff'

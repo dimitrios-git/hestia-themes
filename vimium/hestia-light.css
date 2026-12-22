@@ -1,0 +1,275 @@
+/* GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+   hestia — Vimium theme, light.
+
+   Vimium reads this from its SETTINGS, not from disk. Paste the whole file into
+   Options -> Advanced Options -> "CSS for Vimium UI", once per profile.
+
+   Every rule is unconditional (Vimium's own dark styling hides behind
+   prefers-color-scheme; this file is one variant, whatever the browser prefers) and
+   every selector mirrors Vimium's exactly, because these win on source order at
+   equal specificity, not on being more specific. */
+
+/* Vimium's own custom properties, consumed by the HUD, the vomnibar and the help
+   dialog. Every surface links content_scripts/vimium.css, so redefining them here
+   reaches all of them. */
+:root {
+  --vimium-background-color: #f5f5f5;
+  --vimium-background-text-color: #1a1a1a;
+  --vimium-foreground-color: #e4e4e4;
+  --vimium-foreground-text-color: #1a1a1a;
+  --vimium-link-color: #7c3aed;
+}
+
+/* --- link hints ---------------------------------------------------------- */
+/* The accent as a FILL, hestia's "this is selectable" idiom (waybar focus, the
+   vifm cursor bar). A hint has to read over arbitrary page content, so a ground
+   fill would vanish on a dark site like YouTube; violet-on-white is 5.70:1 and
+   sits on top of anything. */
+div.internal-vimium-hint-marker,
+div > .vimiumHintMarker {
+  background: #7c3aed;
+  border: solid 1px #5b21b6;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 45%);
+}
+
+div.internal-vimium-hint-marker span,
+div > .vimiumHintMarker span {
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: bold;
+  text-shadow: none;
+}
+
+/* The characters you have already typed: DE-EMPHASISED, NOT HIDDEN, which is the
+   distinction Vimium's own #d4ac3a-on-yellow draws. accent_dark on the accent
+   fill was tried first and is ~1.6:1 — the letter disappeared and a half-typed
+   "SD" read as a whole hint "D", which actively misleads. Faded accent_fg keeps
+   it legible while the untyped remainder stays the bright one. */
+div.internal-vimium-hint-marker > .matchingCharacter,
+div > .vimiumHintMarker > .matchingCharacter {
+  color: rgb(255 255 255 / 50%);
+}
+
+/* Filter mode's currently-active hint: inverted rather than recoloured, so it
+   reads as "this one" at a glance. Vimium marks its own colour !important. */
+div > .vimiumActiveHintMarker {
+  background: #f5f5f5;
+  border-color: #7c3aed;
+}
+
+div > .vimiumActiveHintMarker span {
+  color: #7c3aed !important;
+}
+
+/* --- input hints, frame focus, flash ------------------------------------- */
+div.internal-vimium-input-hint {
+  background-color: rgb(124 58 237 / 20%);
+  border: solid 1px #7c3aed;
+}
+
+div.internal-vimium-selected-input-hint {
+  background-color: rgb(124 58 237 / 45%);
+  border: solid 1px #5b21b6 !important;
+}
+
+div.internal-vimium-selected-input-hint span {
+  color: #ffffff !important;
+}
+
+/* "Which frame am I in" — a FOCUS statement, so cyan and not the accent. */
+div.vimium-highlighted-frame {
+  border: 5px solid #087a84;
+}
+
+div.vimium-flash {
+  box-shadow: 0 0 4px 2px #7c3aed;
+}
+
+/* Find-mode matches use the page's ::selection, so it must be stated here. */
+body.vimium-find-mode ::selection {
+  background: #7c3aed;
+  color: #ffffff;
+}
+
+/* The scrim behind the help dialog. */
+iframe.vimium-help-dialog-frame {
+  background-color: rgb(0 0 0 / 55%);
+}
+
+/* --- HUD (the bottom-left toast) ----------------------------------------- */
+/* Like the mako theme: a toast is the ground with an accent edge. */
+#hud-container {
+  background-color: #f5f5f5;
+  color: #1a1a1a;
+  border: 1px solid #7c3aed;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 55%);
+  font-family: inherit;
+}
+
+#hud-body {
+  background-color: #f5f5f5;
+}
+
+#search-area {
+  color: #1a1a1a;
+}
+
+#hud.hud-find {
+  background-color: #e4e4e4;
+  border: 1px solid #c6c6c6;
+  color: #1a1a1a;
+}
+
+span#hud-match-count {
+  color: #626262;
+}
+
+/* --- vomnibar (the o/T/b overlay) ---------------------------------------- */
+/* Ground panel, cyan frame because the overlay IS the focused surface, accent
+   fill on the chosen row. */
+#vomnibar {
+  background: #f5f5f5;
+  color: #1a1a1a;
+  border: 1px solid #087a84;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 55%);
+  font-family: inherit;
+}
+
+#vomnibar input {
+  background-color: #e4e4e4;
+  color: #1a1a1a;
+  border: 1px solid #c6c6c6;
+  box-shadow: none;
+}
+
+#vomnibar input::selection {
+  background-color: #7c3aed;
+  color: #ffffff;
+}
+
+#vomnibar-search-area {
+  border-bottom: 1px solid #c6c6c6;
+}
+
+#vomnibar li {
+  border-bottom: 1px solid #c6c6c6;
+  color: #1a1a1a;
+}
+
+#vomnibar li .url {
+  color: #7c3aed;
+}
+
+#vomnibar li .source,
+#vomnibar li .relevancy {
+  color: #626262;
+}
+
+#vomnibar li em,
+#vomnibar li .title {
+  color: #1a1a1a;
+}
+
+#vomnibar li .match,
+#vomnibar li em .match,
+#vomnibar li .title .match {
+  color: #7c3aed;
+  font-weight: bold;
+}
+
+/* The chosen row: accent fill, and everything on it repainted for that fill --
+   the child rules above are more specific than a bare .selected, so each one
+   needs its .selected twin or the row would keep dim/link text on violet. */
+#vomnibar li.selected {
+  background-color: #7c3aed;
+}
+
+#vomnibar li.selected,
+#vomnibar li.selected em,
+#vomnibar li.selected .title,
+#vomnibar li.selected .url,
+#vomnibar li.selected .source,
+#vomnibar li.selected .relevancy {
+  color: #ffffff;
+}
+
+#vomnibar li.selected .match,
+#vomnibar li.selected em .match,
+#vomnibar li.selected .title .match {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* --- help dialog (?) ------------------------------------------------------ */
+#container {
+  background-color: #f5f5f5;
+  border: 2px solid #c6c6c6;
+  border-radius: 6px;
+}
+
+#dialog {
+  background-color: #f5f5f5;
+  color: #1a1a1a;
+}
+
+h1,
+h2 {
+  color: #1a1a1a;
+}
+
+/* The "vim" in the Vimium wordmark -- the one place the dialog is branded. */
+h1 .vim {
+  color: #7c3aed;
+}
+
+a {
+  color: #7c3aed;
+}
+
+a#close {
+  color: #626262;
+}
+
+a#close:hover {
+  color: #d70000;
+}
+
+div.divider {
+  background-color: #c6c6c6;
+}
+
+.help-description {
+  color: #4e4e4e;
+}
+
+/* --- options page --------------------------------------------------------- */
+/* injectUserCss runs here too, so the settings page follows the desktop rather
+   than sitting stock-grey next to it. */
+body.vimium-body {
+  background-color: #f5f5f5;
+  color: #1a1a1a;
+}
+
+body.vimium-body a,
+body.vimium-body a:visited {
+  color: #7c3aed;
+}
+
+body.vimium-body textarea,
+body.vimium-body input {
+  background-color: #e4e4e4;
+  border: 1px solid #c6c6c6;
+  color: #1a1a1a;
+}
+
+body.vimium-body textarea:focus,
+body.vimium-body input:focus {
+  border-color: #7c3aed;
+  outline: none;
+}
+
+body.vimium-body div.example {
+  color: #626262;
+}

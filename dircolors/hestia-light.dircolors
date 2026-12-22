@@ -1,0 +1,92 @@
+# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# dircolors file, hestia light: the colours of ls, eza and tree. Save it, for
+# instance as ~/.dircolors, and load it from your shell's start-up file:
+#   test -r ~/.dircolors && eval "$(dircolors -b ~/.dircolors)"
+#
+# The file-TYPE colours are those of the vifm, yazi and ranger themes, so a
+# listing looks the same in all of them. They are indices 16-255, the fixed
+# xterm cube, not the sixteen colours that a terminal theme redefines.
+
+# Terminals colour is enabled for (kitty + the usual 256-colour set + console).
+TERM xterm-kitty
+TERM xterm-256color
+TERM screen-256color
+TERM tmux-256color
+TERM *-256color
+TERM xterm
+TERM screen
+TERM tmux
+TERM linux
+
+# --- file types (the vifm-shared table) ---
+RESET 0
+NORMAL 00
+FILE 00                         # regular file — plain, like vifm's Normal fg
+DIR 01;38;5;25                  # vifm Directory
+LINK 38;5;24                    # vifm Link
+ORPHAN 01;38;5;160              # vifm BrokenLink
+MISSING 01;38;5;160
+EXEC 01;38;5;238                # vifm Executable
+MULTIHARDLINK 38;5;172          # vifm HardLink
+SOCK 38;5;162                    # vifm Socket
+DOOR 38;5;162
+FIFO 38;5;24                    # vifm Fifo
+BLK 38;5;130                     # vifm Device
+CHR 38;5;130
+# permission-bit highlights (vifm has no direct analogue — keep them legible)
+SETUID 01;38;5;160
+SETGID 01;38;5;172
+CAPABILITY 01;38;5;160
+STICKY 01;38;5;25
+OTHER_WRITABLE 38;5;25
+STICKY_OTHER_WRITABLE 38;5;25
+
+# --- extension layer (restrained, hestia hues) ------------------------------
+# vifm shows regular files in the plain fg, so this is a deliberate enhancement on
+# top of the vifm-matched types — delete this block for exact `ls`==vifm parity.
+# archives / compressed
+.tar 38;5;160
+.tgz 38;5;160
+.tbz2 38;5;160
+.txz 38;5;160
+.zip 38;5;160
+.gz 38;5;160
+.bz2 38;5;160
+.xz 38;5;160
+.zst 38;5;160
+.7z 38;5;160
+.rar 38;5;160
+# images
+.jpg 38;5;162
+.jpeg 38;5;162
+.png 38;5;162
+.gif 38;5;162
+.bmp 38;5;162
+.tiff 38;5;162
+.webp 38;5;162
+.avif 38;5;162
+.svg 38;5;162
+.ico 38;5;162
+# video
+.mp4 38;5;125
+.mkv 38;5;125
+.webm 38;5;125
+.mov 38;5;125
+.avi 38;5;125
+.m4v 38;5;125
+.flv 38;5;125
+# audio
+.mp3 38;5;24
+.flac 38;5;24
+.ogg 38;5;24
+.opus 38;5;24
+.wav 38;5;24
+.m4a 38;5;24
+.aac 38;5;24
+# documents
+.pdf 38;5;130
+.epub 38;5;130
+.djvu 38;5;130
+# markdown
+.md 38;5;239
+.markdown 38;5;239

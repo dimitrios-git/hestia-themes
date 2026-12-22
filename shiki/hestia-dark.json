@@ -1,0 +1,350 @@
+{
+  "_provenance": "GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette",
+  "name": "hestia-dark",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#1a1a1a",
+    "editor.foreground": "#e0e0e0"
+  },
+  "tokenColors": [
+    {
+      "name": "Comment",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#8c8c8c",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "String",
+      "scope": [
+        "string",
+        "string.quoted",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#32a148"
+      }
+    },
+    {
+      "name": "String escape / regex / interpolation",
+      "scope": [
+        "constant.character.escape",
+        "string.regexp",
+        "punctuation.section.interpolation",
+        "punctuation.definition.template-expression"
+      ],
+      "settings": {
+        "foreground": "#9e77f7"
+      }
+    },
+    {
+      "name": "Constant",
+      "scope": [
+        "constant.numeric",
+        "constant.character",
+        "constant.other"
+      ],
+      "settings": {
+        "foreground": "#ff4f38"
+      }
+    },
+    {
+      "name": "Builtin constant (italic) — True/None/null, library constants",
+      "scope": [
+        "constant.language",
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "#ff4f38",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Language variable (self/this)",
+      "scope": [
+        "variable.language",
+        "variable.parameter.function.language.special.self",
+        "variable.parameter.function.language.special.cls"
+      ],
+      "settings": {
+        "foreground": "#ff4f38",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Keyword (vim Statement, not bold)",
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "keyword.operator",
+        "keyword.other"
+      ],
+      "settings": {
+        "foreground": "#4a8fe4"
+      }
+    },
+    {
+      "name": "Storage (vim StorageClass -> Type)",
+      "scope": [
+        "storage",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#e0a020"
+      }
+    },
+    {
+      "name": "Function/class keywords stay keywords",
+      "scope": [
+        "storage.type.function",
+        "storage.type.class"
+      ],
+      "settings": {
+        "foreground": "#4a8fe4"
+      }
+    },
+    {
+      "name": "Function",
+      "scope": [
+        "entity.name.function",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "#f840ac"
+      }
+    },
+    {
+      "name": "Builtin function (italic) — library/global functions",
+      "scope": [
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#f840ac",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Type / class",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.namespace"
+      ],
+      "settings": {
+        "foreground": "#e0a020"
+      }
+    },
+    {
+      "name": "Builtin type (italic) — library/primitive types",
+      "scope": [
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#e0a020",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Builtin primitive type (italic) — C/C++ int/unsigned/...",
+      "scope": [
+        "storage.type.built-in",
+        "storage.type.primitive"
+      ],
+      "settings": {
+        "foreground": "#e0a020",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Preprocessor / import",
+      "scope": [
+        "meta.preprocessor",
+        "keyword.control.import",
+        "keyword.control.export",
+        "keyword.control.directive",
+        "keyword.control.at-rule"
+      ],
+      "settings": {
+        "foreground": "#0cb2c0"
+      }
+    },
+    {
+      "name": "Decorator / attribute / annotation",
+      "scope": [
+        "entity.name.function.decorator",
+        "meta.decorator",
+        "punctuation.definition.decorator",
+        "meta.annotation",
+        "storage.type.annotation"
+      ],
+      "settings": {
+        "foreground": "#0cb2c0"
+      }
+    },
+    {
+      "name": "Parameter (italic)",
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#e0e0e0",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Plain (variables, punctuation)",
+      "scope": [
+        "variable",
+        "variable.other",
+        "punctuation",
+        "meta.brace",
+        "punctuation.separator",
+        "punctuation.terminator"
+      ],
+      "settings": {
+        "foreground": "#e0e0e0"
+      }
+    },
+    {
+      "name": "Object key / property name (plain)",
+      "scope": [
+        "support.type.property-name",
+        "entity.name.tag.yaml",
+        "meta.object-literal.key"
+      ],
+      "settings": {
+        "foreground": "#e0e0e0",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Tag",
+      "scope": [
+        "entity.name.tag",
+        "punctuation.definition.tag"
+      ],
+      "settings": {
+        "foreground": "#4a8fe4"
+      }
+    },
+    {
+      "name": "Tag attribute",
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#e0a020"
+      }
+    },
+    {
+      "name": "Heading H2–H6 (cyan, matches glow sections)",
+      "scope": [
+        "markup.heading",
+        "markup.heading entity.name"
+      ],
+      "settings": {
+        "foreground": "#22cdda",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Heading H1 (violet, matches glow title)",
+      "scope": [
+        "markup.heading.1",
+        "markup.heading.1 entity.name",
+        "markup.heading.1.markdown"
+      ],
+      "settings": {
+        "foreground": "#9e77f7",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Bold",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "#e0e0e0",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Italic",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Link",
+      "scope": [
+        "markup.underline.link",
+        "markup.link",
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#9e77f7",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Raw / code span",
+      "scope": [
+        "markup.raw",
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "#9e77f7"
+      }
+    },
+    {
+      "name": "Diff inserted",
+      "scope": [
+        "markup.inserted",
+        "meta.diff.header.to-file"
+      ],
+      "settings": {
+        "foreground": "#32a148"
+      }
+    },
+    {
+      "name": "Diff deleted",
+      "scope": [
+        "markup.deleted",
+        "meta.diff.header.from-file"
+      ],
+      "settings": {
+        "foreground": "#ff4f38"
+      }
+    },
+    {
+      "name": "Diff changed",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#4a8fe4"
+      }
+    },
+    {
+      "name": "Invalid",
+      "scope": [
+        "invalid",
+        "invalid.illegal"
+      ],
+      "settings": {
+        "foreground": "#ffffff",
+        "background": "#9b0000"
+      }
+    }
+  ]
+}

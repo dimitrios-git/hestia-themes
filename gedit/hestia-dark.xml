@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette -->
+<style-scheme id="hestia-dark" name="hestia" kind="dark">
+  <description>The hestia palette</description>
+  <style name="text" foreground="#e0e0e0" background="#1a1a1a"/>
+  <style name="selection" foreground="#ffffff" background="#7c3aed"/>
+  <style name="cursor" foreground="#ffffff"/>
+  <style name="secondary-cursor" foreground="#8c8c8c"/>
+  <style name="current-line" background="#262626"/>
+  <style name="current-line-number" foreground="#ffffff" background="#262626" bold="true"/>
+  <style name="line-numbers" foreground="#585858" background="#1a1a1a"/>
+  <style name="bracket-match" foreground="#ff00af" bold="true"/>
+  <style name="bracket-mismatch" foreground="#ffffff" background="#9b0000"/>
+  <style name="right-margin" foreground="#3a3a3a" background="#262626"/>
+  <style name="search-match" foreground="#000000" background="#32a148"/>
+  <style name="def:comment" foreground="#8c8c8c" italic="true"/>
+  <style name="def:shebang" foreground="#8c8c8c" bold="true"/>
+  <style name="def:doc-comment-element" italic="true"/>
+  <style name="def:string" foreground="#32a148"/>
+  <style name="def:special-char" foreground="#9e77f7"/>
+  <style name="def:constant" foreground="#ff4f38"/>
+  <style name="def:identifier" foreground="#f840ac"/>
+  <style name="def:statement" foreground="#4a8fe4"/>
+  <style name="def:operator" foreground="#4a8fe4"/>
+  <style name="def:type" foreground="#e0a020"/>
+  <style name="def:preprocessor" foreground="#0cb2c0"/>
+  <style name="def:error" foreground="#ffffff" background="#9b0000"/>
+  <style name="def:note" foreground="#1a1a1a" background="#9e77f7" bold="true"/>
+  <style name="def:underlined" foreground="#9e77f7" underline="single"/>
+  <style name="diff:added-line" foreground="#32a148"/>
+  <style name="diff:changed-line" foreground="#4a8fe4"/>
+  <style name="diff:removed-line" foreground="#ff4f38"/>
+</style-scheme>

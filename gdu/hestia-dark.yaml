@@ -1,0 +1,23 @@
+# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# gdu — hestia dark
+# No quit dialog: gdu asks after any scan of 3 s or more, and its dialogs
+# ignore every style key (tview paints their frame terminal blue). Press E to
+# export a scan worth keeping; `gdu -f FILE` reads it back.
+no-confirm-quit: true
+style:
+    header:
+        text-color: "#ffffff"
+        background-color: "#7c3aed"
+    footer:
+        text-color: "#ffffff"
+        background-color: "#7c3aed"
+        number-color: "#ffffff"
+    selected-row:
+        text-color: "#ffffff"
+        background-color: "#585858"
+    marked:
+        text-color: "#ffffff"
+        background-color: "#7c3aed"
+    result-row:
+        number-color: "#e0e0e0"
+        directory-color: "#00afff"

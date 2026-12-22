@@ -1,0 +1,107 @@
+# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# yazi theme, hestia dark. Install it as theme.toml in yazi's
+# configuration directory. Partial on purpose: yazi merges this over its
+# embedded defaults.
+
+[mgr]
+cwd = { fg = "#7c3aed", bold = true }
+find_keyword = { fg = "#000000", bg = "#ffaf00", bold = true }
+find_position = { fg = "#fa74c2", bold = true }
+marker_copied = { fg = "#2f9844", bg = "#2f9844" }
+marker_cut = { fg = "#ff4f38", bg = "#ff4f38" }
+marker_marked = { fg = "#0087d7", bg = "#0087d7" }
+marker_selected = { fg = "#7c3aed", bg = "#7c3aed" }
+count_copied = { fg = "#ffffff", bg = "#2f9844" }
+count_cut = { fg = "#000000", bg = "#ff4f38" }
+count_selected = { fg = "#ffffff", bg = "#7c3aed" }
+border_style = { fg = "#3a3a3a" }
+
+[indicator]
+parent = { fg = "#000000", bg = "#9e9e9e" }
+current = { fg = "#000000", bg = "#9e9e9e", bold = true }
+padding = { open = " ", close = " " }  # spaces, not "": the caps take a cell each, and "" shifts the row left
+
+[tabs]
+active = { fg = "#ffffff", bg = "#7c3aed", bold = true }
+inactive = { fg = "#adadad", bg = "#262626" }
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#ffffff", bg = "#7c3aed", bold = true }
+normal_alt = { fg = "#7c3aed", bg = "#262626" }
+select_main = { fg = "#ffffff", bg = "#0087d7", bold = true }
+select_alt = { fg = "#0087d7", bg = "#262626" }
+unset_main = { fg = "#000000", bg = "#ffaf00", bold = true }
+unset_alt = { fg = "#ffaf00", bg = "#262626" }
+
+[status]
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+perm_sep = { fg = "#8c8c8c" }
+perm_type = { fg = "#2f9844" }
+perm_read = { fg = "#d78700" }
+perm_write = { fg = "#7c3aed" }
+perm_exec = { fg = "#0cb2c0" }
+progress_label = { bold = true }
+progress_normal = { fg = "#7c3aed", bg = "#262626" }
+progress_error = { fg = "#ffffff", bg = "#5b21b6" }
+
+[which]
+mask = { bg = "#1a1a1a" }
+cand = { fg = "#22cdda" }
+rest = { fg = "#8c8c8c" }
+desc = { fg = "#af87ff" }
+separator_style = { fg = "#8c8c8c" }
+
+[confirm]
+border = { fg = "#7c3aed" }
+title = { fg = "#7c3aed", bold = true }
+btn_yes = { fg = "#ffffff", bg = "#7c3aed" }
+
+[spot]
+border = { fg = "#7c3aed" }
+title = { fg = "#7c3aed", bold = true }
+tbl_col = { fg = "#7c3aed" }
+tbl_cell = { fg = "#ffaf00", reversed = true }
+
+[notify]
+title_info = { fg = "#2f9844" }
+title_warn = { fg = "#ffaf00" }
+title_error = { fg = "#ff4f38" }
+
+[pick]
+border = { fg = "#7c3aed" }
+active = { fg = "#7c3aed", bold = true }
+
+[input]
+border = { fg = "#7c3aed" }
+
+[cmp]
+border = { fg = "#7c3aed" }
+
+[tasks]
+border = { fg = "#7c3aed" }
+hovered = { fg = "#7c3aed", bold = true }
+
+[help]
+on = { fg = "#22cdda" }
+run = { fg = "#fa74c2" }
+desc = { fg = "#8c8c8c" }
+footer = { fg = "#1a1a1a", bg = "#adadad" }
+
+# File-type rules — the same colours as in the vifm, ranger and dircolors
+# themes, so a listing looks the same in all of them.
+[filetype]
+rules = [
+    { fg = "#fa74c2" , mime = "image/*" },
+    { fg = "#f725a0" , mime = "video/*" },
+    { fg = "#22cdda" , mime = "audio/*" },
+    { fg = "#ff4f38" , mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}" },
+    { fg = "#ffaf00" , mime = "application/{pdf,doc,rtf}" },
+    { fg = "#ff4f38", crossed = true , url = "*", is = "orphan" },
+    { fg = "#3ab953" , url = "*", is = "exec" },
+    { fg = "#ffffff", bg = "#5b21b6" , url = "*", is = "dummy" },
+    { fg = "#ffffff", bg = "#5b21b6" , url = "*/", is = "dummy" },
+    { fg = "#00afff", bold = true , url = "*/" },
+]

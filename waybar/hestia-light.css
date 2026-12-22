@@ -1,0 +1,14 @@
+/* GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+   Waybar colour names, hestia light. Put the file beside your style.css and
+   @import it at the top. It defines names and styles nothing by itself. */
+
+@define-color bg #f5f5f5;
+@define-color text #1a1a1a;
+@define-color muted #4e4e4e;
+@define-color border #c6c6c6;
+@define-color surface_alt #dadada;
+@define-color accent #7c3aed;
+@define-color accent_fg #ffffff;
+@define-color danger #d70000;
+@define-color focus #087a84;
+@define-color icon_muted #808080;
