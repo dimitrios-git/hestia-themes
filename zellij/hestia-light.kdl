@@ -1,4 +1,4 @@
-// GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+// GENERATED for hestia-themes from palette.yml v0.14.0 + scopes.yml — do not edit; the colours change in the palette
 // zellij theme, hestia light. zellij loads every .kdl file in the themes
 // folder of its configuration directory. The dark and the light file both
 // define the theme under the name hestia: install one of them, as hestia.kdl,

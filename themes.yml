@@ -1,8 +1,8 @@
-# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# GENERATED for hestia-themes from palette.yml v0.14.0 + scopes.yml — do not edit; the colours change in the palette
 # What is themed, what is not, and what was decided against.
 
 name: hestia-themes
-palette_version: 0.13.1
+palette_version: 0.14.0
 licence: GPL-3.0-or-later
 statuses:
   maintained: Rendered from the palette at every release, and in use.

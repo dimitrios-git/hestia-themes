@@ -1,4 +1,4 @@
-# GENERATED for hestia-themes from palette.yml v0.13.1 + scopes.yml — do not edit; the colours change in the palette
+# GENERATED for hestia-themes from palette.yml v0.14.0 + scopes.yml — do not edit; the colours change in the palette
 # gdu — hestia dark
 # No quit dialog: gdu asks after any scan of 3 s or more, and its dialogs
 # ignore every style key (tview paints their frame terminal blue). Press E to
