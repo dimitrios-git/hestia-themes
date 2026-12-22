@@ -3,9 +3,12 @@
 The colour themes of the hestia Linux desktop, dark and light, rendered from
 one palette and published for people who want the themes without the project.
 
-Today this repository holds the colorscheme for Vim and Neovim. The themes for
-the other applications hestia uses are added with the next release, each in a
-folder of its own.
+Each folder holds the theme of one application, with a README of its own: how
+to install it, what was checked, and its limits. `themes.yml` lists everything:
+what is themed, what is not, and what was decided against. `palette.yml` holds
+the colours all of it is rendered from. The colorscheme for Vim and Neovim is
+at `colors/hestia.vim`, where plugin managers look for it, and is described
+below.
 
 This repository was named `hestia.vim` until 2026-12-22. The old address
 redirects here, so an existing install keeps updating.
@@ -172,20 +175,22 @@ Screenshots are plain `vim` (no plugins) in [kitty](https://sw.kovidgoyal.net/ki
 with Lilex Nerd Font, shot headlessly by hestia's screenshot rig — just the
 terminal surface, no desktop chrome around it. (Python is up top.)
 
-## Contributing — this file is generated
+## Contributing — the files are generated
 
-`colors/hestia.vim` is a **generated artifact**: it is rendered from hestia's
-palette (`palette.yml`, the single source of truth for the whole desktop —
-terminal, bat, VS Code, web code blocks all render from the same tables) and
-mirrored here verbatim. The version of this repo tracks the palette version
-stamped in the file's first line. The generator and its palette live in the
-hestia desktop repo, which is not public — so this repo is the colorscheme's
-public home, but not where it is authored.
+The files here are **generated artifacts**, all but this README, the
+screenshots and the licence texts: they are rendered from hestia's palette (the
+single source of truth for the whole desktop — terminal, bat, VS Code, web code
+blocks all render from the same tables; `palette.yml` here is a copy of it) and
+written here as they were rendered. A tag of this repo is the palette version
+stamped in the files; the tags up to `v0.13.0` are from when the repo held the
+Vim colorscheme alone. The generator lives in the hestia desktop repo, which is
+not public — so this repo is the themes' public home, but not where they are
+authored.
 
 - **Bug reports and suggestions**: issues are welcome here — this is the right
   place for them.
 - **Colour changes**: are made upstream in hestia's palette and re-rendered, so
-  a PR editing `colors/hestia.vim` directly can't be merged — the next render
+  a PR editing a generated file directly can't be merged — the next render
   would overwrite it. Open an issue describing the change instead.
 
 ## Attribution
